@@ -1,0 +1,51 @@
+[
+    {
+        "product_id": "phone-001",
+        "name": "Nova X Smartphone",
+        "category": "Electronics",
+        "price": 32999,
+        "date": "2026-11-01"
+    },
+    {
+        "product_id": "phone-001",
+        "name": "Nova X Smartphone",
+        "category": "Electronics",
+        "price": 34999,
+        "date": "2026-11-15"
+    },
+    {
+        "product_id": "phone-001",
+        "name": "Nova X Smartphone",
+        "category": "Electronics",
+        "price": 29999,
+        "date": "2026-12-01"
+    },
+    {
+        "product_id": "headphones-001",
+        "name": "Sonic Wireless Headphones",
+        "category": "Electronics",
+        "price": 4999,
+        "date": "2026-11-05"
+    },
+    {
+        "product_id": "headphones-001",
+        "name": "Sonic Wireless Headphones",
+        "category": "Electronics",
+        "price": 4499,
+        "date": "2026-11-20"
+    },
+    {
+        "product_id": "headphones-001",
+        "name": "Sonic Wireless Headphones",
+        "category": "Electronics",
+        "price": 4599,
+        "date": "2026-12-03"
+    },
+    {
+        "product_id": "20000",
+        "name": "iphone",
+        "category": "mobile",
+        "price": 20000.0,
+        "date": "2026-12-09"
+    }
+]
